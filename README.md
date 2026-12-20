@@ -1,4 +1,4 @@
-# Business Data & AI Quality Review
+# 
 
 **SQL-based business-data validation, reconciliation and human-in-the-loop AI label assurance.**
 
