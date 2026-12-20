@@ -1,0 +1,20 @@
+{
+  "allowed_currencies": ["GBP", "EUR", "USD"],
+  "allowed_customer_statuses": ["active", "inactive"],
+  "allowed_invoice_statuses": ["paid", "open", "overdue"],
+  "amount_outlier_threshold": 25000.0,
+  "human_review_confidence_threshold": 0.8,
+  "severity": {
+    "MISSING_CUSTOMER_REGION": "medium",
+    "DUPLICATE_INVOICE_ID": "high",
+    "ORPHAN_CUSTOMER": "high",
+    "NON_POSITIVE_AMOUNT": "high",
+    "DUE_DATE_BEFORE_INVOICE_DATE": "high",
+    "UNSUPPORTED_CURRENCY": "medium",
+    "MISSING_PRODUCT_CATEGORY": "medium",
+    "ORPHAN_PAYMENT": "high",
+    "PAYMENT_AMOUNT_MISMATCH": "high",
+    "AMOUNT_STATISTICAL_OUTLIER": "medium"
+  }
+}
+
