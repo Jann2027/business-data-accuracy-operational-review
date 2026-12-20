@@ -2,12 +2,6 @@
 
 **SQL-based business-data validation, reconciliation and human-in-the-loop AI label assurance.**
 
-[![CI](https://github.com/gbadedata/business-data-ai-quality-review/actions/workflows/ci.yml/badge.svg)](https://github.com/gbadedata/business-data-ai-quality-review/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Data](https://img.shields.io/badge/Data-Synthetic%20only-6f42c1)
-
 Business Data & AI Quality Review is a reproducible Python and SQLite workflow for validating customer, invoice and payment data before it is used for reporting or AI training. It combines SQL quality controls, financial reconciliation, anomaly detection, model-label evaluation and risk-based human review in one auditable pipeline.
 
 The repository uses deterministic synthetic data. Its results demonstrate pipeline and evaluation mechanics; they are not claims about a deployed model or live customer records.
@@ -219,6 +213,3 @@ This is a local reference implementation, not a deployed service. Production har
 - [AI review protocol](docs/ai-review-protocol.md)
 - [Verified demonstration](evidence/verified-demo.md)
 
-## License
-
-Released under the [MIT License](LICENSE).
